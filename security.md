@@ -187,4 +187,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Arma 3 · Updated 2026-12-10 · Shared under the MIT License*
+*Arma 3 · Updated 2026-12-11 · Shared under the MIT License*
